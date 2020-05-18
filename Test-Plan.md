@@ -1,4 +1,5 @@
-# Readr Test Plan
+Below are the cumulative Tests that should be performed before each release. There are some notes regarding to the current state of the project, but I plan to remove those once I have created issues.
+
 ## Add A User
 **Description:** 
 > On the Login Screen, the user shall be able to create a username.  
@@ -77,9 +78,9 @@
 **Description:**
 > The user shall be able to enter a word (or part of a word) and receive results
 > The results shall contain:
-> - the line the word was within
-> - an approximate line number the word was found on.
-> - an approximate position the start of the word within the line the word was found on.
+> - display the line of words the word was found within
+> - an approximate line number the word was found within.
+> - an approximate position the start of the word within the line the word was found within.
 
 **Restrictions:**
 > None explicitly defined.
