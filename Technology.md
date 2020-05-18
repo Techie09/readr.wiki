@@ -17,4 +17,4 @@
 - Hololens (support coming soon)
 
 ## Installer
-- Inno Setup
+- [Inno Setup](https://jrsoftware.org/isdl.php) and [Guide](https://martin-klappacher.com/tutorial-windows-installer-for-your-unity-game/)
